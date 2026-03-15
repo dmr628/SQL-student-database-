@@ -1,0 +1,38 @@
+-- Student Management Database Project
+-- Created for CV and GitHub
+
+-- 1️⃣ Create students table
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    name VARCHAR(50),
+    department VARCHAR(50),
+    age INT
+);
+
+-- 2️⃣ Insert student records
+INSERT INTO students VALUES
+(1,'Ahmet','MIS',21),
+(2,'Ayse','MIS',22),
+(3,'Mehmet','Computer Engineering',23),
+(4,'Fatma','Business',20),
+(5,'Ali','MIS',21);
+
+-- 3️⃣ Example queries (optional for learning or demo)
+-- Show all students
+-- SELECT * FROM students;
+
+-- Show only MIS students
+-- SELECT * FROM students WHERE department='MIS';
+
+-- Calculate average age of all students
+-- SELECT AVG(age) FROM students;
+
+-- Count students per department
+-- SELECT department, COUNT(*) AS student_count
+-- FROM students
+-- GROUP BY department;
+
+-- Show oldest student
+-- SELECT * FROM students
+-- ORDER BY age DESC
+-- LIMIT 1;
